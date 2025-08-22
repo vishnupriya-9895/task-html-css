@@ -66,3 +66,16 @@ h1{
      margin-left: 145px;
     margin-top: -36px;
 }
+.num{
+    display: flex
+    ;justify-content: space-between;
+    text-align: center;
+}
+.chef button{
+    height: 60px;
+    width: 40px;
+    cursor: pointer;
+   
+    color: black;
+    
+}
