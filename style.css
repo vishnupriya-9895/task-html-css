@@ -1,0 +1,68 @@
+*{
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 0;
+}
+.nav{
+    height: 165px;
+    width: 1353px;
+    display: flex;
+
+    justify-content: space-between;
+}
+.imgg{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.head1{
+   width: 301px;
+    height: 89px;
+}
+.main-head{
+    display: flex;
+}
+#hello{
+    margin-top: 80px;
+}
+.chef{
+    text-align: center;
+    margin-top: 117px;
+}
+.foot1{
+        width: 388px;
+}
+footer{
+    display: flex;
+}
+.butt{
+    background-color: grey;
+   height: 25px;
+    width: 55px;
+}
+
+
+.ba1{
+    display: flex;
+    padding-bottom: 28px;
+}
+.ba2{
+    display: flex;
+     padding-bottom: 28px;
+}
+.ba3{
+    display: flex;
+     padding-bottom: 28px;
+}#bla{
+    background-color: black;
+    color: aliceblue;
+}
+h1{
+    font-family: "Karma", sans-serif;
+    font-weight: 600px;
+}
+
+.pp p{
+     margin-left: 145px;
+    margin-top: -36px;
+}
